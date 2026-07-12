@@ -471,13 +471,13 @@ public final class SphereSettingsScreen extends Screen {
             updateMessage();
         }
 
-        private static double normalize(int distance) {
-            return (Math.clamp(distance, 24, 96) - 24) / 72.0;
-        }
+    private static double normalize(int distance) {
+        return (Math.clamp(distance, 24, 256) - 24) / 232.0;
+    }
 
-        private int distance() {
-            return 24 + (int) Math.round(value * 72.0);
-        }
+    private int distance() {
+        return 24 + (int) Math.round(value * 232.0);
+    }
 
         @Override
         protected void updateMessage() {
