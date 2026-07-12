@@ -302,7 +302,6 @@ public final class SphereSettingsScreen extends Screen {
 
     @Override
     public void render(DrawContext context, int mouseX, int mouseY, float deltaTicks) {
-        renderBackground(context, mouseX, mouseY, deltaTicks);
         context.fill(0, 0, width, height, COLOR_OVERLAY);
         fillBorder(context, panelX, panelY, panelWidth, panelHeight, COLOR_ORANGE, COLOR_PANEL);
         context.fill(panelX + 5, panelY + 5, panelX + panelWidth - 5, panelY + 27, COLOR_PANEL_2);
