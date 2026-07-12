@@ -112,7 +112,7 @@ public final class ModConfig {
     }
 
     public static synchronized void setRenderDistance(int renderDistance) {
-        int next = Math.clamp(renderDistance, 24, 96);
+        int next = Math.clamp(renderDistance, 24, 256);
         if (next != data.renderDistance) {
             data.renderDistance = next;
             revision++;
